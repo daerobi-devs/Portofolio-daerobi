@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: ['/moments/studio-dae-admin'],
     },
-    sitemap: 'https://daeroom.my.id/sitemap.xml',
+    sitemap: 'https://daerobi.my.id/sitemap.xml',
   };
 }

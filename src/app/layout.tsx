@@ -15,7 +15,7 @@ const monoFont = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://daeroom.my.id"),
+  metadataBase: new URL("https://daerobi.my.id"),
   title: {
     default: "Daerobi — Full-Stack Software Engineer & Homelab Architect",
     template: "%s | Daerobi",
@@ -24,6 +24,7 @@ export const metadata: Metadata = {
     "Official Portfolio of Daerobi — Full-Stack Software Engineer, Founder Buatin.biz.id & Informatics Student at Universitas Pamulang. Specializing in Next.js, React, TypeScript, Docker, and AI Agentic workflows.",
   keywords: [
     "Daerobi",
+    "daerobi.my.id",
     "daeroom",
     "daeroom.my.id",
     "Daerobi Portfolio",
@@ -38,17 +39,17 @@ export const metadata: Metadata = {
     "Coolify",
     "Proxmox",
   ],
-  authors: [{ name: "Daerobi", url: "https://daeroom.my.id" }],
+  authors: [{ name: "Daerobi", url: "https://daerobi.my.id" }],
   creator: "Daerobi",
   publisher: "Daerobi",
   alternates: {
-    canonical: "https://daeroom.my.id",
+    canonical: "https://daerobi.my.id",
   },
   openGraph: {
     title: "Daerobi — Full-Stack Software Engineer & Homelab Architect",
     description:
       "Official Portfolio of Daerobi — Full-Stack Software Engineer, Founder Buatin.biz.id. Membangun aplikasi web modern, sistem terdistribusi, dan infrastruktur homelab mandiri.",
-    url: "https://daeroom.my.id",
+    url: "https://daerobi.my.id",
     siteName: "Daerobi Portfolio",
     locale: "id_ID",
     type: "website",
@@ -99,8 +100,8 @@ export default function RootLayout({
     "@type": "Person",
     name: "Daerobi",
     alternateName: ["daeroom", "dae.obiy"],
-    url: "https://daeroom.my.id",
-    image: "https://daeroom.my.id/dr-logo.png",
+    url: "https://daerobi.my.id",
+    image: "https://daerobi.my.id/dr-logo.png",
     jobTitle: "Full-Stack Software Engineer & Founder",
     worksFor: {
       "@type": "Organization",
@@ -115,7 +116,7 @@ export default function RootLayout({
       "https://github.com/daerobi-devs",
       "https://www.instagram.com/dae.obiy",
       "https://wa.me/6285123607711",
-      "https://daeroom.my.id",
+      "https://daerobi.my.id",
     ],
     knowsAbout: [
       "Software Engineering",
