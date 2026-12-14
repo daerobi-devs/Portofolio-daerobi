@@ -265,6 +265,28 @@ export function ResponsiveIcon({ className = "w-3.5 h-3.5" }: TechIconProps) {
   );
 }
 
+// 26. PostgreSQL
+export function PostgresIcon({ className = "w-3.5 h-3.5" }: TechIconProps) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <ellipse cx="12" cy="6" rx="7.5" ry="3.2" fill="#336791" fillOpacity="0.18" stroke="#336791" strokeWidth="1.8" />
+      <path d="M4.5 6v6c0 1.77 3.36 3.2 7.5 3.2s7.5-1.43 7.5-3.2V6" stroke="#336791" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M4.5 12v6c0 1.77 3.36 3.2 7.5 3.2s7.5-1.43 7.5-3.2v-6" stroke="#336791" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+// 27. MinIO S3
+export function MinioIcon({ className = "w-3.5 h-3.5" }: TechIconProps) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M5 7h14l-1.6 12.2A2 2 0 0 1 15.42 21H8.58a2 2 0 0 1-1.98-1.8L5 7Z" fill="#C72E49" fillOpacity="0.15" stroke="#C72E49" strokeWidth="1.8" strokeLinejoin="round" />
+      <ellipse cx="12" cy="7" rx="7" ry="2.5" fill="#C72E49" fillOpacity="0.22" stroke="#C72E49" strokeWidth="1.8" />
+      <path d="M9 13.5l3 2.5 3-2.5" stroke="#C72E49" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
 // Helper to get matching official tech icon
 export function getTechIcon(name: string, className = "w-3.5 h-3.5 shrink-0") {
   const normalized = name.toLowerCase().trim();
@@ -273,7 +295,9 @@ export function getTechIcon(name: string, className = "w-3.5 h-3.5 shrink-0") {
   if (normalized.includes("react")) return <ReactIcon className={className} />;
   if (normalized.includes("typescript") || normalized === "ts") return <TypeScriptIcon className={className} />;
   if (normalized.includes("tailwind")) return <TailwindIcon className={className} />;
-  if (normalized.includes("supabase") || normalized.includes("postgres")) return <SupabaseIcon className={className} />;
+  if (normalized.includes("supabase")) return <SupabaseIcon className={className} />;
+  if (normalized.includes("postgres")) return <PostgresIcon className={className} />;
+  if (normalized.includes("minio") || normalized.includes("s3")) return <MinioIcon className={className} />;
   if (normalized.includes("docker")) return <DockerIcon className={className} />;
   if (normalized.includes("coolify")) return <CoolifyIcon className={className} />;
   if (normalized.includes("gemini")) return <GeminiIcon className={className} />;

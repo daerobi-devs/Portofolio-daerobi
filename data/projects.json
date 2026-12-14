@@ -41,6 +41,78 @@
       ]
     },
     {
+      "id": "kampushost",
+      "card_title": "KampusHost",
+      "nama": "KampusHost — Cloud PaaS & Hosting Instan Mahasiswa",
+      "tagline": "Mini-Vercel Mahasiswa: Deploy GitHub, Instant Drop ZIP & Subdomain Auto-SSL",
+      "deskripsi_singkat": "Platform cloud hosting PaaS mandiri untuk mahasiswa yang memungkinkan deploy tugas web, portofolio, hingga skripsi dalam hitungan detik via GitHub (Nixpacks/Docker/Static) maupun Instant Drop ZIP. Dilengkapi subdomain gratis *.kampushost.biz.id dengan auto-SSL, database PostgreSQL terisolasi, QR Code generator presentasi, dan AI Agent MCP Gateway.",
+      "fitur_utama": [
+        "Express 3-Step GitHub Deploy (Nixpacks, Static, Dockerfile & Monorepo Base Directory)",
+        "Instant Drop ZIP/Folder untuk hosting web statis instan tanpa Git",
+        "Subdomain gratis *.kampushost.biz.id & *.buatin.biz.id dengan Cloudflare Auto-SSL",
+        "Live Hardware Telemetry via Proxmox VE API & Smart Build Log Diagnostics",
+        "QR Code Generator per proyek (export PNG siap slide presentasi) & AI Agent MCP Gateway",
+        "Google OAuth, GitHub OAuth, Smart OTP Email/WA, serta automasi invoice & lifecycle"
+      ],
+      "tech_stack": [
+        "Next.js 15",
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS v4",
+        "PostgreSQL",
+        "MinIO S3",
+        "MCP Protocol",
+        "Docker",
+        "Coolify",
+        "Cloudflare"
+      ],
+      "link_live": "https://kampushost.biz.id/",
+      "link_repo": "https://github.com/daerobi-devs/kampushost",
+      "hosting": "Coolify v4 + Proxmox VE Dedicated Student Node (CT 106)",
+      "screenshot": "/screenshots/kampushost-preview.png",
+      "screenshot_full": "/screenshots/kampushost.png",
+      "screenshots_extra": [
+        "/screenshots/kampushost-features.png",
+        "/screenshots/kampushost-login.png"
+      ]
+    },
+    {
+      "id": "daeroom-cloud",
+      "card_title": "Daeroom Cloud",
+      "nama": "Daeroom Cloud — Modern Backend & Database Platform",
+      "tagline": "Self-Hosted Supabase Alternative: PostgreSQL 16, MinIO S3, Managed Auth & MCP",
+      "deskripsi_singkat": "Platform backend & database cloud terpadu (self-hosted alternative Supabase) yang menyediakan provisioning 1-klik database PostgreSQL 16 terisolasi per proyek, object storage MinIO S3, Auth-as-a-Service REST API, Table Editor interaktif, Monaco SQL Studio, Schema ERD visualizer, Speed Engine LRU cache, serta integrasi MCP untuk AI coding agents.",
+      "fitur_utama": [
+        "1-Klik Provisioning PostgreSQL 16 terisolasi (per-project role & connection limit) + MinIO S3 Bucket",
+        "Credentials Hub bergaya Supabase dengan auto-generated DATABASE_URL, API Keys & .env snippet",
+        "Interactive Table Editor (spreadsheet CRUD), Monaco SQL Studio & Schema ERD Visualizer",
+        "Managed REST API & Auth-as-a-Service (/api/v1/rest, /auth, /storage) dengan 1 MB Bounded LRU Speed Cache",
+        "AI Agent MCP Server terintegrasi untuk Cursor, Claude Code, dan Windsurf",
+        "Backup & Restore .sql 1-klik, API Logs Latency Chart, serta S3 Storage Explorer drag-and-drop"
+      ],
+      "tech_stack": [
+        "Next.js 16",
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS v4",
+        "PostgreSQL",
+        "MinIO S3",
+        "MCP Protocol",
+        "Docker",
+        "Coolify",
+        "Cloudflare"
+      ],
+      "link_live": "https://cloud.daeroom.my.id/",
+      "link_repo": "https://github.com/daerobi-devs/clouddaeroom",
+      "hosting": "Coolify Docker + Proxmox Homelab (CT 105 PostgreSQL 16 & MinIO S3)",
+      "screenshot": "/screenshots/daeroomcloud-preview.png",
+      "screenshot_full": "/screenshots/daeroomcloud.png",
+      "screenshots_extra": [
+        "/screenshots/daeroomcloud-features.png",
+        "/screenshots/daeroomcloud-docs.png"
+      ]
+    },
+    {
       "id": "atlas",
       "card_title": "Atlas — Student Hub",
       "nama": "Atlas — Personal Dashboard & Student Hub",
